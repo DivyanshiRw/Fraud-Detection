@@ -1,0 +1,5 @@
+# Ignore dataset
+Fraud.csv
+
+# Ignore Jupyter autosaves
+.ipynb_checkpoints/
